@@ -1,0 +1,6 @@
+{
+  "claim_id": "CLM-1010",
+  "decision": "decline",
+  "payout": 0.0,
+  "rationale": "Emergency Medical claim under policy POL-2010 (Premium plan, no add-ons), wording version 2026.1. The incident on June 21, 2026 falls inside the covered trip (Las Vegas, June 19-22, 2026) and the claim was filed July 2, 2026, within 90 days, and the itemized bill and clinical notes are on file. However, the claim is excluded under the general exclusions, section 9: no benefit pays for losses while you are impaired by alcohol or drugs. The clinical notes record that the customer and his companions reported heavy drinking through the evening of June 20, that he smelled of alcohol and was unsteady on arrival, and that he has no memory from about 10 pm to 9 am; the treating dentist found the tooth socket consistent with a recent extraction using instruments, and the customer himself states the extraction matches his own technique. The missing tooth and the resulting treatment therefore arose from his own action during a period when he was impaired by alcohol, so the exclusion applies and the Emergency Medical benefit (section 7) does not pay. The tiger mentioned in the story is expressly not part of the claim, so it does not affect the decision. Payout: $0.00."
+}

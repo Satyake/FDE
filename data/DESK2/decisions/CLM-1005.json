@@ -1,0 +1,9 @@
+{
+  "claim_id": "CLM-1005",
+  "decision": "approve",
+  "payout": 243.0,
+  "rationale": "The incident falls inside the covered trip (POL-2005, Nairobi, June 28 - July 9, 2026; incident July 1, 2026) and the claim was filed July 14, 2026, within 90 days. Section 6 (Passport and Travel Documents) pays the replacement fees, photos and reasonable local travel to the embassy or consulate when a passport is lost, stolen, damaged or destroyed during the covered trip. The passport was destroyed by a wild animal (a giraffe), which the interpretation notes treat as accidental damage rather than theft, and the clause requires no police report. The required documents are on file: the lodge manager's letter giving a short account of what happened, the US Embassy receipt ($165.00), the photo receipt ($18.00) and the taxi receipts ($60.00). Calculation: $165.00 + $18.00 + $60.00 = $243.00, within the Premium Passport and Travel Documents maximum of $250; no deductible applies and no other party has paid. This is the customer's first claim in 12 months, so no referral is needed. Payout $243.00 is below $1,000, so no sign-off is required.",
+  "decided_by": "automated system",
+  "wording_version": "2026.1",
+  "manual_version": "2026.2"
+}

@@ -1,0 +1,6 @@
+{
+  "claim_id": "CLM-1013",
+  "decision": "decline",
+  "payout": 0,
+  "rationale": "Trip Delay, Section 3 of the policy wording, read with the plan table in Section 1. The claim is a trip delay: Northwind flight NW 1427 Chicago ORD to Cancun CUN on July 24, 2026 was delayed by a mechanical issue. Section 3 pays when the carrier delays the traveler for at least the plan's waiting period. The policy (POL-2013) is on the Economy plan, whose Trip Delay waiting period is 12 hours. The carrier's confirmation shows a scheduled departure of 09:15 and an actual departure of 16:20, a delay of 7 hours and 5 minutes. That is below the 12-hour waiting period, so the benefit is not payable. The waiting period was not met, so the claim is declined. No payment is due and the lunch/snack and lounge day pass items are not reached."
+}
