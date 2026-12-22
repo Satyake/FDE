@@ -1,0 +1,12 @@
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+cdk.out/
+.cdk.staging/
+agentcore/.cache/
+agentcore/.cli/
+agentcore/aws-targets.json
+!agentcore/cdk/lib/
